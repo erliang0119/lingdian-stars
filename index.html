@@ -1489,7 +1489,7 @@ body.day .tip::after{background:rgba(236,244,250,.92);border-color:rgba(60,84,10
   transition:opacity .9s ease,transform .8s cubic-bezier(.2,.7,.2,1);}
 .gx.on{opacity:1;pointer-events:auto;transform:none;}
 .gx.out{opacity:0;transform:translateY(-9%);}
-.gx-scene{display:flex;flex-direction:column;min-height:calc(100svh - 86px);
+.gx-scene{display:flex;flex-direction:column;min-height:0;
   padding:calc(clamp(58px,9vh,88px) + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom));}
 body.day .gx{
   background:
@@ -1517,7 +1517,7 @@ body.day .gx-sb{color:rgba(46,68,88,.55);}
 .gx.on .gx-tt{opacity:1;transform:none;transition:opacity 1s ease .2s,transform 1.2s cubic-bezier(.2,.7,.2,1) .2s;}
 .gx.on .gx-sb{opacity:1;transform:none;transition:opacity 1s ease .34s,transform 1.2s cubic-bezier(.2,.7,.2,1) .34s;}
 
-.gxo{position:relative;flex:1;min-height:clamp(286px,42vh,346px);margin:clamp(4px,.9vh,12px) -6px 0;
+.gxo{position:relative;flex:0 0 auto;height:clamp(372px,44vh,420px);margin:clamp(4px,.9vh,12px) -6px 0;
   overflow:hidden;touch-action:pan-y;}
 .gxo-ring{position:absolute;left:50%;top:calc(50% - 30px);width:83%;height:50%;
   transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(176,208,232,.2);}
