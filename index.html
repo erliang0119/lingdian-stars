@@ -1935,6 +1935,20 @@ body.day .lv-body h3{color:#242830;}
 body.day .lv-sub{color:rgba(44,48,60,.6);}
 body.day .lv-hint{color:rgba(40,44,56,.36);}
 
+
+/* ---------- 页面切换提示 ---------- */
+.pg-tip{display:block;margin:14px 0 0;font-family:var(--sans);font-size:7px;
+  letter-spacing:.24em;text-indent:.24em;line-height:1.9;text-align:center;
+  color:rgba(176,202,222,.44);pointer-events:none;}
+body.day .pg-tip{color:rgba(40,62,82,.38);}
+.iv-tip{margin:0;padding:9px 0 13px;border-top:1px solid rgba(255,255,255,.06);
+  font-size:6.5px;letter-spacing:.2em;text-indent:.2em;}
+body.day .iv-tip{border-top-color:rgba(40,60,80,.1);}
+.mu-tip{margin:10px 0 0;font-size:6.5px;}
+.gx-tip{margin:0 auto 0 0;text-align:left;font-size:7px;letter-spacing:.2em;}
+.tr-tip{margin-top:12px;}
+.th-tip-back{margin-top:10px;}
+.sd-tip{position:absolute;left:0;right:0;bottom:clamp(78px,12vh,104px);margin:0;}
 </style>
 </head>
 <body class="locked">
@@ -1955,6 +1969,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
       <button class="iv-no" id="ivNo">拒绝</button>
       <button class="iv-yes" id="ivYes">接受</button>
     </div>
+    <div class="pg-tip iv-tip">接 受 · 去 听 一 首 歌　｜　拒 绝 · 另 一 条 路</div>
   </div>
 </div>
 
@@ -2033,7 +2048,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
     <span class="as-wl" aria-hidden="true"></span>
     <p class="as-sub">let it be as it is</p>
   </div>
-  <span class="as-hint">回 到 雨 夜</span>
+  <span class="as-hint">轻 触 · 回 到 雨 夜</span>
 </section>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2092,6 +2107,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
       </div>
     </div>
     <div class="tr-meta"><span class="tr-no">X V I I I</span><span class="tr-name">THE MOON</span></div>
+    <p class="pg-tip tr-tip">上 滑 · 我 的 碎 片　｜　下 滑 · 返 回 卡 牌</p>
   </div>
 </section>
 <section class="three" id="three" aria-hidden="true">
@@ -2119,7 +2135,8 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
       </div>
     </div>
     <div class="th-tip" id="thTip">轻 点 展 开</div>
-    <div class="th-next" aria-hidden="true"><span></span><em>上 滑</em></div>
+    <div class="th-next" aria-hidden="true"><span></span><em>上 滑 · 结 尾</em></div>
+    <p class="pg-tip th-tip-back">下 滑 · 返 回 塔 罗</p>
   </div>
 </section>
 <section class="shard" id="shard" aria-hidden="true">
@@ -2131,6 +2148,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
       <span class="sd-rule" aria-hidden="true"></span>
       <span class="sd-tail" aria-hidden="true"></span>
     </div>
+    <p class="pg-tip sd-tip">下 滑 · 也 可 退 回</p>
     <button class="sd-back" id="sdBack" type="button">退 回</button>
   </div>
 </section>
@@ -2143,6 +2161,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
     <h2 class="ed-line">你是下雨时的屋檐</h2>
     <span class="ed-en">Y O U &nbsp; A R E &nbsp; T H E &nbsp; E A V E S</span>
     <span class="ed-end"><i></i><em>终</em><i></i></span>
+    <p class="pg-tip">下 滑 · 返 回 碎 片</p>
   </div>
 </section>
 
@@ -2187,7 +2206,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
   <div class="load">
     <div class="load-row"><span>档 案 加 载 中 …</span><span class="lv" id="lv">0%</span></div>
     <div class="lbar"><i id="lfill"></i><b id="ldot"></b></div>
-    <div class="lhl" id="lhl">轻 触 任 意 位 置 · 完 成 加 载</div>
+    <div class="lhl" id="lhl">轻 触 任 意 位 置 · 翻 开 邀 请</div>
   </div>
 </section>
 
@@ -2284,6 +2303,8 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
 
 
 
+  <p class="pg-tip mu-tip">轻 触 下 方 · 前 往 卡 牌</p>
+
   <button class="mu-go" id="muGo" aria-label="开始好奇我了吗">
     <span class="mu-go-pill">开 始 好 奇 我 了 吗</span>
     <i class="mu-go-hr"></i>
@@ -2356,6 +2377,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
   </div>
 
   <div class="gx-foot">
+    <span class="pg-tip gx-tip">下 滑 · 回 到 音 乐</span>
     <span class="gx-idx" id="gxIdx">0 1 / 0 8</span>
   </div>
  </div>
@@ -3203,7 +3225,7 @@ body.day .lv-hint{color:rgba(40,44,56,.36);}
         window.__gxOpen=true;
         if(swipeEl){
           var lab=swipeEl.querySelector('span:last-child');
-          if(lab) lab.textContent='做好见面的准备';
+          if(lab) lab.textContent='上 滑 或 轻 触 · 去 见 塔 罗';
         }
         setTimeout(function(){ cover.style.display='none'; cover.classList.add('gone'); },1420);
         setTimeout(function(){ var c=document.getElementById('gacFx'); if(c) c.style.display='none'; },2100);
